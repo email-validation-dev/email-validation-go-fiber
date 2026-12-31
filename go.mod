@@ -3,7 +3,7 @@ module email-validation.org/go/evfiber
 go 1.26.0
 
 require (
-	email-validation.org/go/emailvalidation v1.2.0
+	email-validation.org/go/emailvalidation v1.3.1
 	github.com/gofiber/fiber/v3 v3.8.0
 	github.com/valyala/fasthttp v1.83.0
 )

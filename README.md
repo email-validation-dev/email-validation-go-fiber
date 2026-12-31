@@ -8,7 +8,7 @@ why. One `POST /v1/validate` per address, never retried and never batched.
 
 Go 1.26 or later (Fiber v3's own minimum), Fiber v3 (v3.8.0 or later: `go.mod` asks for v3.8.0; Fiber v2 is not
 supported: v3 made `fiber.Ctx` an interface). The API calls go through our Go SDK
-(`email-validation.org/go/emailvalidation` v1.2.0), which uses Go's `net/http` client, not fasthttp's. fasthttp v1.83.0
+(`email-validation.org/go/emailvalidation` v1.3.1), which uses Go's `net/http` client, not fasthttp's. fasthttp v1.83.0
 (Fiber's own) is required directly: the middleware reads the request with its args. Not yet tried in a real production
 app.
 

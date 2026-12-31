@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.1.4] - 2026-12-31
+
+- Security fixes. Please update to 1.1.4.
+- It takes our Go SDK v1.3.1 from the Go module proxy, which was v1.2.0 before.
+
 ## [1.1.3] - 2026-12-28
 
 - Security fixes. Please update to 1.1.3.

@@ -22,7 +22,7 @@ import (
 )
 
 // Version is this package's version.
-const Version = "1.1.3"
+const Version = "1.1.4"
 
 const platform = "fiber"
 
